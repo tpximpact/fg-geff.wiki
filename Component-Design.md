@@ -1,4 +1,3 @@
-# Component Design
 https://medium.com/@lewisplushumphreys/how-were-using-component-based-design-5f9e3176babb
 
 ## The Parts that make up Component Design
