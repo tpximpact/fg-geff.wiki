@@ -1,5 +1,3 @@
-# Setting Up & Variables
-
 As explained in the [installation guide](https://github.com/wearefuturegov/geff/) you will need to reference the two main CSS imports for GEFF in your css application.
 
 Seperating GEFF's variables and the style files allow you to override any of the original base variables found in GEFF. If you create a variable-override SCSS file and place it in between the two GEFF css imports within your application file, you can override any variables used in the base layout.
