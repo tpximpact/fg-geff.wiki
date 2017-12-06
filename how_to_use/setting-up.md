@@ -1,4 +1,4 @@
-# Setting Up
+# Setting Up & Variables
 
 As explained in the [installation guide](https://github.com/wearefuturegov/geff/) you will need to reference the two main CSS imports for GEFF in your css application.
 
