@@ -2,8 +2,9 @@
 * How to use GEFF:
 	* [Readme & Installation](https://github.com/wearefuturegov/geff/)
 	* [On the Shoulders of Giants](On-the-Shoulders-of-Giants)
-	* [Setting Up & Variables](Setting-up)
+	* [Setting Up & Variables](Setting-up-and-Variables)
 	* [Grid & Layout](Grid-and-Layout)
+	* [Media Sizings](Media-Sizings)
 	* Components:
 		* 
 * Our thinking:
