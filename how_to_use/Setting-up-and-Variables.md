@@ -34,7 +34,7 @@ $base-font-color: $black;
 $base-border-color: $medium-gray;
 $base-background-color: #fff;
 ```
-### Structure
+### Border Radius
 The border radius used as a base for all card and button components - set to 0 if no border radius is wanted.
 
 ```scss
@@ -43,7 +43,7 @@ $base-border-radius: 4px;
 $base-border: 1px solid $base-border-color;
 ```
 ### Typography 
-The base font for everything is the core font of the users operating system. To change the font family just add into your variable-override file any new fonts you want to use and change the `$base-font-family` or `$heading-font-family`.
+The base font for everything is the core font of the users operating system. To change the font family just add into your variable-override file any new fonts you want to use and change the `$base-font-family` or `$heading-font-family`. [More info about Typography](Typography)
 
 ```scss
 $font-stack-system: -apple-system, BlinkMacSystemFont, "Avenir Next", "Avenir", "Segoe UI", "Lucida Grande", "Helvetica Neue", "Helvetica", "Fira Sans", "Roboto", "Noto", "Droid Sans", "Cantarell", "Oxygen", "Ubuntu", "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
@@ -56,7 +56,7 @@ $heading-line-height: 1.2;
 ```
 
 ### Media Queries
-These Media queries are used for any css relating to media sizes. If needed these can also be changed in the variable file.
+These Media queries are used for any css relating to media sizes. If needed these can also be changed in the variable file. These are used to control our media query mixins, [you can find out more here](Media-Sizings).
 
 ```scss
 $tablet-width: 640px;

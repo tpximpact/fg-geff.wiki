@@ -5,6 +5,7 @@
 	* [Setting Up & Variables](Setting-up-and-Variables)
 	* [Grid & Layout](Grid-and-Layout)
 	* [Media Sizings](Media-Sizings)
+	* [Typography](Typography)
 	* Components:
 		* 
 * Our thinking:
