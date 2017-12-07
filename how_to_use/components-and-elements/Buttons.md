@@ -1,5 +1,3 @@
-## Buttons
-
 GEFF provides a core styling for all you button needs. 
 Usefully if you need to edit the styles of buttons just use the line `#{$all-buttons}` which will apply style to all types of buttons - think about when you try to style a set of buttons but then the submit ends up being styled completely differently, annoying right?
 

@@ -1,5 +1,3 @@
-## Forms
-
 There are some basic styles for forms, similar to buttons, most of it is stripping out weird browser stylings and cleaning it up, making sure spacings are regular etc.
 
 `#{$all-text-inputs}` is another useful helper for styling all text based inputs, which are currently set to 50% width on desktop - this may be important to change if you do not want it in your project. Alongside this there is a helper class, `.full_width_inputs` if there is occasionally a single input that you want to be full width:

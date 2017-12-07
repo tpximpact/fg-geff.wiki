@@ -1,5 +1,3 @@
-## Media Sizings
-
 If you have already read the [Grid and Layout](Grid-and-Layout) page then you will have seen some of these in use. These are some of GEFF's most useful mixins. 
 
 ```scss

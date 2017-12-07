@@ -1,5 +1,3 @@
-## Typography
-
 We have already talked about some basic Typography variables like font in the [setup and variables page](Setting-up-and-Variables).
 
 We have some basic helpers for quickly adding style - especially useful for inline spans.
