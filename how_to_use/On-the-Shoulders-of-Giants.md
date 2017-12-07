@@ -2,7 +2,7 @@ We would like to take a moment to thank all of those who came before us 👏 and
 
 There is some important documentation you may want to have access to, in order to work with GEFF listed below, with quick links for documentation below.
 
-For the base framework of GEFF we have used the mixin libraries from <a href="http://bourbon.io/" target="_blank">Bourbon 🥃</a>, the lightweight and flexible grid from <a href="https://neat.bourbon.io/" target="_blank">Neat</a>.
+For the base framework of GEFF we have used the mixin libraries from <a href="http://bourbon.io/" target="_blank">Bourbon 🥃</a>, the lightweight and flexible grid from <a href="https://neat.bourbon.io/" target="_blank">Neat</a>. The documentation for these will come in useful when working with GEFF - in particular for creating custom grids.
 
 <a href="https://necolas.github.io/normalize.css/" target="_blank">Normalize</a> is used to strip back the browser styles.
 
