@@ -8,6 +8,10 @@
 	* [Typography](Typography)
 	* Components & Elements:
 		* [Buttons](Buttons)
+		* [Forms & Simple-Form](Forms)
+		* [Lists](Lists)
+		* [Cards](Cards)
+		* [Alerts](Alerts)
 * Our thinking:
 	* [Additional strategies in designing with code](Additional-strategies-in-designing-with-code)
 	* [Component Design](Component-Design)
