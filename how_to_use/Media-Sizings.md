@@ -42,13 +42,13 @@ You have a block of content which the client would like to run through the rainb
 
 ```haml
 #rainbow // we have this containing the .container so that the colour will fill the width of the website.
-	.container
-		.full_width
-			%h2 This is our Rainbow website!
-		.half
-			%p Take a look at this website on all different screen sizes to see the rainbow colours!
-		.half
-		=image_tag("beautiful_rainbow_picture") // another useful part of GEFF is that all images have a max-width as standard of 100% so it will not break out of this 6 column 
+  .container
+    .full_width
+      %h2 This is our Rainbow website!
+    .half
+      %p Take a look at this website on all different screen sizes to see the rainbow colours!
+    .half
+      =image_tag("beautiful_rainbow_picture") // another useful part of GEFF is that all images have a max-width as standard of 100% so it will not break out of this 6 column 
 ```
 
 Here is how you style it using GEFFs media mixins:
@@ -57,17 +57,17 @@ Here is how you style it using GEFFs media mixins:
 #rainbow {
 	background-color: red; // mobile first - the first colour is red and styled directly onto the container's container
 	
-	@include tablet {
-		background-color: yellow; // we are skipping orange because we don't have enough for all the colours!
-	}
+  @include tablet {
+    background-color: yellow; // we are skipping orange because we don't have enough for all the colours!
+  }
 	
-	@include desktop {
-		background-color: green;
-	}	
+  @include desktop {
+    background-color: green;
+  }	
 	
-	@include hd-desktop {
-		background-color: blue;
-	}	
+  @include hd-desktop {
+    background-color: blue;
+  }	
 }
 ```
 

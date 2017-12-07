@@ -34,6 +34,7 @@ $base-font-color: $black;
 $base-border-color: $medium-gray;
 $base-background-color: #fff;
 ```
+
 ### Border Radius
 The border radius used as a base for all card and button components - set to 0 if no border radius is wanted.
 
@@ -63,3 +64,11 @@ $tablet-width: 640px;
 $desktop-width: 960px;
 $hd-desktop-width: 1440px;
 ```
+
+### Customisation
+
+As explained you can easily customise GEFF to your project by creating the variable override file. GEFF also has a load of other base styles and components you can read about in the other pages on the wiki. But obviously no one project is the same - and GEFF isn't meant to define the style of the project, its a tool for creating the base framework of the front end, and providing some useful helpers and mixins. Customisation is fully the aim for any project using GEFF and do not feel constrained by anything. 
+
+What I would recommend is as you customise GEFF in your project, just create new scss files that will sit on top of the layers. Have a look at our thinking on [Component Design](Component-Design) which includes naming conventions and folder and file structure. This is the same structure GEFF follows. So in your project, lets say you want to completely customise the **button** element. (Don't forget if its as simple as changing the colour or removing the border-radius - you can do so in the variable override file!)
+
+What I recommend you do is create a new folder in your project called `elements/` in here you can create a `buttons.scss` file which you can put all of you styles relating to buttons in. **Of course you can do this for any element or component!** GEFF does not mind, GEFF knows that no one project will always have the same style of card, or form, GEFF just gives an initial style to get you going. 

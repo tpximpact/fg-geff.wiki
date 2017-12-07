@@ -6,8 +6,8 @@
 	* [Grid & Layout](Grid-and-Layout)
 	* [Media Sizings](Media-Sizings)
 	* [Typography](Typography)
-	* Components:
-		* 
+	* Components & Elements:
+		* [Buttons](Buttons)
 * Our thinking:
 	* [Additional strategies in designing with code](Additional-strategies-in-designing-with-code)
 	* [Component Design](Component-Design)
