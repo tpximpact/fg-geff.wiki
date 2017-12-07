@@ -2,7 +2,7 @@
 
 We are using Neat as our lightweight and flexible grid framework. Alongside this GEFF has helper classes that create a basic layout option that can be used simply and quickly. 
 
-If you want to customise your own grids rather than using the core classes then it is super easy to do so, just follow the instructions in the [documentation](https://neat.bourbon.io/docs/latest/) and [examples](https://neat.bourbon.io/examples/) of Neat (I personally find the examples easier to follow, but the documentation allows you to fully understand how to edit everything in the grid, even down the the guttering or the number of columns)
+If you want to customise your own grids rather than using the core classes then it is super easy to do so, just follow the instructions in the [documentation](https://neat.bourbon.io/docs/latest/) and [examples](https://neat.bourbon.io/examples/) of Neat (I personally find the examples easier to follow, but the documentation allows you to fully understand how to edit everything in the grid, even down the the guttering or the number of columns).
 
 We are using a grid of 12 columns with a 10px gutter as standard, however this can easily be changed in the variables override file.
 
@@ -45,7 +45,7 @@ Container also has a set of automatically restricted widths at desktop and then 
 			2nd half width content
 ```
 
-In this example we also take advantage of our set of helpers for regularly used grid sizes. We have `.full_width` used for 12 column grids - this is important because if you want to just take advantage of the other sizes of grids, **all full width content will need to go inside one of these divs to ensure the content is all inline.** It is rather self explanitory, `.half` is used for 6 columns, then `.third` and `.quarter` you can probably guess.
+In this example we also take advantage of our set of helpers for regularly used grid sizes. We have `.full_width` used for 12 column grids - this is important because if you want to just take advantage of the other sizes of grids, **all full width content will need to go inside one of these divs to ensure the content is all inline.** It is rather self explanatory, `.half` is used for 6 columns, then `.third` and `.quarter` you can probably guess.
 
 ```scss
 .full_width { // 12 column
@@ -106,7 +106,7 @@ If you need to hide content, you can easily give it the class `.hidden`, this al
 }
 ```
 
-We also have the use of individual chelpers to hide content contextually depending on screen size, most useful if you have something that only needs to be seen on mobile, or vice versa.
+We also have the use of individual helpers to hide content contextually depending on screen size, most useful if you have something that only needs to be seen on mobile, or vice versa.
 
 ```scss
 .no_mobile {
