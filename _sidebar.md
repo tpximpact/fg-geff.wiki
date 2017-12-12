@@ -12,6 +12,9 @@
 		* [Lists](Lists)
 		* [Cards](Cards)
 		* [Alerts](Alerts)
+	* Functions:
+		* [Alert Functions](Alert-Functions)
+		* [Auto Fit Image](Auto-Fit-Image)
 * Our thinking:
 	* [Additional strategies in designing with code](Additional-strategies-in-designing-with-code)
 	* [Component Design](Component-Design)
