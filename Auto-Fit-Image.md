@@ -16,7 +16,9 @@ In order for this to work, you just need to simply add the class `.auto_fit_imag
 
 This option can be customised from just being in the centre. If you set a data attribute for `align` on the image to be either 'left', 'top', 'right' or 'bottom' it will align the image to each of these alignments.
 
-Now this is not perfect and if we want to develop this further the code could do with a bit of refactoring, and we could possibly add in more options for the alignment.
+Now this is not perfect and if we want to develop this further the code could do with a bit of refactoring, and we could possibly add in more options for the alignment. This also needs fully testing on all container sizes. 
+
+I have also found that placing the call to the function within `$(window).load(function() {` helps to improve issues related to images not loading before js, but we could do with a better solution to this.
 
 ```js
 $.fn.autoFitImage = function() {
