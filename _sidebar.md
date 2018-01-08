@@ -12,6 +12,7 @@
 		* [Lists](Lists)
 		* [Cards](Cards)
 		* [Alerts](Alerts)
+		* [Smooth Scroll](Smooth-Scroll)
 * Our thinking:
 	* [Additional strategies in designing with code](Additional-strategies-in-designing-with-code)
 	* [Component Design](Component-Design)
