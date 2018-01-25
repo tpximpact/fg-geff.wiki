@@ -32,17 +32,44 @@ A basic grid can easily be achieved using the classes within GEFF. `.container` 
 }
 ```
 
+A standard example could be something like this:
+
+
+```haml
+.container
+  .full_width
+    Full width content
+  .half
+    half width content
+  .half
+    2nd half width content
+  .third
+    33% width content
+  .third
+    2nd 33% half width content
+  .third
+    3rd 33% width content
+  .quarter
+    25% half width content
+  .quarter
+    2nd 25% width content
+  .quarter
+    3rd 25% half width content
+  .quarter
+    4th 25% width content
+```
+
 Container also has a set of automatically restricted widths at desktop and then HD desktop screen sizes. So **importantly** if you are wanting to create a full width image or coloured background with a grid on top of it, then this div would go on the outside of the container. For example:
 
 ```haml
 .colour_block
-	.container
-		.full_width
-			Full width content
-		.half
-			half width content
-		.half
-			2nd half width content
+  .container
+    .full_width
+      Full width content
+    .half
+      half width content
+    .half
+      2nd half width content
 ```
 
 In this example we also take advantage of our set of helpers for regularly used grid sizes. We have `.full_width` used for 12 column grids - this is important because if you want to just take advantage of the other sizes of grids, **all full width content will need to go inside one of these divs to ensure the content is all inline.** It is rather self explanatory, `.half` is used for 6 columns, then `.third` and `.quarter` you can probably guess.
