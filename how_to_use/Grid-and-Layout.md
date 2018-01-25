@@ -39,18 +39,21 @@ A standard example could be something like this:
 .container
   .full_width
     Full width content
+
   .half
     half width content
   .half
     2nd half width content
+
   .third
     33% width content
   .third
     2nd 33% half width content
   .third
     3rd 33% width content
+
   .quarter
-    25% half width content
+    25% 25% width content
   .quarter
     2nd 25% width content
   .quarter
