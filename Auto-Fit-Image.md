@@ -12,7 +12,7 @@ $('.auto_fit_image').autoFitImage();
 
 The auto fit image function is here to allow you to contain any image within a container efficiently. Don't you just hate it when you build a website which allows people to add in images such as profile or case study image, and then the user decides to add in a portrait photo which you have not tested or expected, because why are photos ever in portrait?! Well in todays smartphone environment this is only going to become more common place. Luckily auto-fit-image is here to help!
 
-In order for this to work, you just need to simply add the class `.auto_fit_image` to any image **the image HAS to be inside a div that has overflow set to hidde and the image should not have any style on in - in particular width should be max-100% and height auto**. This function will detect if the image is portrait or landscape, and then appropriately set height or width to 100% and the other to auto. It will also set a negative margin for the overlap putting the image into its central point. 
+In order for this to work, you just need to simply add the class `.auto_fit_image` to any image **the image HAS to be inside a div that has overflow set to hidden and the image should not have any style on in - in particular width should be max-100% and height auto**. This function will detect if the image is portrait or landscape, and then appropriately set height or width to 100% and the other to auto. It will also set a negative margin for the overlap putting the image into its central point. 
 
 This option can be customised from just being in the centre. If you set a data attribute for `align` on the image to be either 'left', 'top', 'right' or 'bottom' it will align the image to each of these alignments.
 
