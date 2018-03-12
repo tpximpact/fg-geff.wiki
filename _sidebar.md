@@ -16,6 +16,7 @@
 		* [Alert Functions](Alert-Functions)
 		* [Auto Fit Image](Auto-Fit-Image)
 		* [Smooth Scroll](Smooth-Scroll)
+                * [Accordion](Accordion)
 * Our thinking:
 	* [Additional strategies in designing with code](Additional-strategies-in-designing-with-code)
 	* [Component Design](Component-Design)
