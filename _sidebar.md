@@ -18,6 +18,7 @@
 		* [Smooth Scroll](Smooth-Scroll)
 		* [Accordion](Accordion)
 		* [Touch to Dial](Touch-to-Dial)
+		* [Sticky](Sticky)
 * Our thinking:
 	* [Additional strategies in designing with code](Additional-strategies-in-designing-with-code)
 	* [Component Design](Component-Design)
